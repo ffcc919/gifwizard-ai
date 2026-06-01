@@ -1,0 +1,8 @@
+{
+  "name": "GifWizard AI",
+  "description": "Convert MP4 to GIF with AI-powered tagging and professional adjustment tools including brightness, contrast, and sharpening.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
